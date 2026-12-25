@@ -23,7 +23,7 @@ for fun and personal interest.
 A free desktop app for macOS, Windows and Linux that checks FIDO2 security keys from any
 vendor (authenticity, known vulnerabilities), shows which accounts depend on which key,
 and helps with backups and lost keys. It is young – if you have a security key, I would be
-glad about a test report or an issue.
+glad about a [test report](https://github.com/FiraSenax/KeyMelier/issues/new?template=tested-with.yml) or an issue.
 
 [![Latest release](https://img.shields.io/github/v/release/FiraSenax/KeyMelier?style=flat-square&label=release)](https://github.com/FiraSenax/KeyMelier/releases/latest)
 [![Website](https://img.shields.io/badge/docs-firasenax.github.io%2FKeyMelier-7a1f3d?style=flat-square)](https://firasenax.github.io/KeyMelier/)
